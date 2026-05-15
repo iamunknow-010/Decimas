@@ -1,0 +1,24 @@
+2026-05-14 17:30:55 | INFO     | =======================================================
+2026-05-14 17:30:55 | INFO     |   PIPELINE DE DATOS - INICIO
+2026-05-14 17:30:55 | INFO     | =======================================================
+2026-05-14 17:30:55 | INFO     | Iniciando descarga desde: https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/sklearn/datasets/data/iris.csv
+2026-05-14 17:30:55 | INFO     | Descarga exitosa -> C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\data\raw_data.csv  (2.7 KB)
+2026-05-14 17:30:55 | INFO     | CSV cargado: 150 filas x 5 columnas
+2026-05-14 17:30:55 | INFO     | Columnas: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)', 'target']
+2026-05-14 17:30:55 | INFO     | Validacion completa -> Registros validos: 150 | Registros rechazados: 0
+2026-05-14 17:30:55 | INFO     | Registros limpios guardados -> C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\output\data_final.csv
+2026-05-14 17:30:55 | INFO     | Registros rechazados guardados -> C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\output\rejected_records.csv
+2026-05-14 17:30:55 | INFO     | -------------------------------------------------------
+2026-05-14 17:30:55 | INFO     | REPORTE FINAL DEL PIPELINE
+2026-05-14 17:30:55 | INFO     | -------------------------------------------------------
+2026-05-14 17:30:55 | INFO     |   Fecha/hora de inicio : 2026-05-14 17:30:55
+2026-05-14 17:30:55 | INFO     |   Duracion total       : 0.49 s
+2026-05-14 17:30:55 | INFO     |   Total registros      : 150
+2026-05-14 17:30:55 | INFO     |   Registros validos    : 150  (100.0 %)
+2026-05-14 17:30:55 | INFO     |   Registros rechazados : 0  (0.0 %)
+2026-05-14 17:30:55 | INFO     |   Archivo limpio       : C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\output\data_final.csv
+2026-05-14 17:30:55 | INFO     |   Archivo rechazados   : C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\output\rejected_records.csv
+2026-05-14 17:30:55 | INFO     |   Log del proceso      : C:\Users\VI-Alumno\Downloads\pipeline_datos\pipeline_datos\logs\process.log
+2026-05-14 17:30:55 | INFO     | -------------------------------------------------------
+2026-05-14 17:30:55 | INFO     |   PIPELINE FINALIZADO CORRECTAMENTE
+2026-05-14 17:30:55 | INFO     | =======================================================
